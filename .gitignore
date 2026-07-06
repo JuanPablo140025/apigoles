@@ -1,0 +1,18 @@
+# Carpetas de dependencias (¡La más importante!)
+node_modules/
+.pnpm-store/
+
+# Archivos de configuración local o secretos (por si luego usas variables de entorno)
+.env
+.env.local
+
+# Archivos temporales o de registro de errores
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Archivos molestos del sistema operativo
+.DS_Store
+Thumbs.db
